@@ -6,6 +6,8 @@ It can be used to deterministically estimate an unknown spatial attribute of an 
 E.g. the altitude of a not yet measured point. 
 <br/>
 The distance between the points has to be known, as they are used to calculate the desired spatial attribute.
+<br/>
+Major flaws of this method are the inability to account for spatial continuity and the redundancy of data.
 
 ***
 
@@ -18,8 +20,7 @@ The distance between the points has to be known, as they are used to calculate t
 [![algorithm explanation](https://img.youtube.com/vi/3eoEWcxXBNs/0.jpg)](https://www.youtube.com/watch?v=3eoEWcxXBNs "algorithm explanation")
 
 # Kriging Overview
-The Kriging model is a statistical model
-![]
+The Kriging model is a statistical model, that accounts for redundancy, spatial continuity and location/closeness of given data.
 
 ## Formulas and theoretical explanation:
 [![Theoretical explanation](https://img.youtube.com/vi/CVkmuwF8cJ8/0.jpg)](https://www.youtube.com/watch?v=CVkmuwF8cJ8 "Theoretical explanation")
@@ -27,5 +28,3 @@ The Kriging model is a statistical model
 
 ## Example/Interactive Demonstration
 [Intuitive explanation](https://github.com/GeostatsGuy/ExcelNumericalDemos/blob/master/Simple_Kriging_Demo.xlsx)
-
-## 
