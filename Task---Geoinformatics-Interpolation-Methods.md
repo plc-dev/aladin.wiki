@@ -1,4 +1,4 @@
-# Overview
+# Inverse Distance Weighting (IDW) Overview
 IDW is an interpolation algorithm, leveraging tobler's first law of geography: "everything is related to everything else, but near things are more related than distant things."
 <br/>
 It can be used to deterministically estimate an unknown spatial attribute of an unmeasured point with the help of surrounding measured points.
@@ -16,3 +16,16 @@ The distance between the points has to be known, as they are used to calculate t
 ## Video explaining the algorithm:
 <br/><br/>
 [![algorithm explanation](https://img.youtube.com/vi/3eoEWcxXBNs/0.jpg)](https://www.youtube.com/watch?v=3eoEWcxXBNs "algorithm explanation")
+
+# Kriging Overview
+The Kriging model is a statistical model
+![]
+
+## Formulas and theoretical explanation:
+[![Theoretical explanation](https://img.youtube.com/vi/CVkmuwF8cJ8/0.jpg)](https://www.youtube.com/watch?v=CVkmuwF8cJ8 "Theoretical explanation")
+[![Intuitive explanation](https://img.youtube.com/vi/J-IB4_QL7Oc/0.jpg)](https://www.youtube.com/watch?v=J-IB4_QL7Oc "Intuitive explanation")
+
+## Example/Interactive Demonstration
+[Intuitive explanation](https://github.com/GeostatsGuy/ExcelNumericalDemos/blob/master/Simple_Kriging_Demo.xlsx)
+
+## 
